@@ -1,3 +1,3 @@
 Welcome to the webdeacon wiki!
 
-ChangeLog
+[ChangeLog](https://github.com/gasolin/webdeacon/wiki/ChangeLog)
