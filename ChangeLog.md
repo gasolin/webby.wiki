@@ -5,6 +5,7 @@
 * fix auto gh-pages deployment
 * add commitizen support
 * refactor
+* store and access verbs through indexedDB
 
 ## 0.2 2016/1/3
 
