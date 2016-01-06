@@ -1,3 +1,11 @@
+## 0.3 In development
+
+* add `config app` command to list all apps
+* add MPL 2.0 license
+* fix auto gh-pages deployment
+* add commitizen support
+* refactor
+
 ## 0.2 2016/1/3
 
 ### feature
