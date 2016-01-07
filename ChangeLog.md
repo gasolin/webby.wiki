@@ -1,6 +1,6 @@
 ## 0.3 In development
 
-### feature
+### Feature
 
 * let user able to add/remove app to the `open` verb
 * add commitizen support
@@ -22,14 +22,14 @@ credit: gasolin, youwenliang
 
 ## 0.2 2016/1/3
 
-### feature
+### Feature
 * add weather widget
 * run eslint check on travis
 
-### fix
+### Fix
 * hide iframe border #14 
 
-### change
+### Change
 * add google tasks widget
 * refactor renderTags/renderSuggestion/queryInstantSuggestions to parse with parseResult object
 
@@ -37,10 +37,10 @@ credit: gasolin
 
 ## 0.1 2016/1/1
 
-### feature
+### Feature
 * support open url with iframe in dialog (**widget**)
 
-### change
+### Change
 * fork from [moonbar](https://github.com/gasolin/moonbar) to chat like interface
 * update library versions
 
