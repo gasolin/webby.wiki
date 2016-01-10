@@ -1,4 +1,6 @@
-## 0.3 In development
+## 0.4 In development
+
+## 0.3 2016/1/10
 
 ### Feature
 
