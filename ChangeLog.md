@@ -1,5 +1,16 @@
 ## 0.4 In development
 
+### Feature
+
+* support template string
+* cache dialogs
+
+### Change
+* rename project to webby
+* Not clean input when open app
+* open app in same page
+
+
 ## 0.3 2016/1/10
 
 ### Feature
