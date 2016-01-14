@@ -1,5 +1,7 @@
 ## 0.4 In development
 
+validate it will be useful when it did works as browser's [new tab addon](https://addons.mozilla.org/en-US/firefox/addon/tabwebby/)
+
 ### Feature
 
 * support template string
@@ -7,11 +9,12 @@
 
 ### Change
 * rename project to webby
-* Not clean input when open app
 * open app in same page
-
+* Not clean input when open app
 
 ## 0.3 2016/1/10
+
+validate verbs could be store locally in indexedDB and extensible
 
 ### Feature
 
@@ -35,6 +38,8 @@ credit: gasolin, youwenliang
 
 ## 0.2 2016/1/3
 
+validate the prototype structure could be more extensible
+
 ### Feature
 * add weather widget
 * run eslint check on travis
@@ -50,6 +55,8 @@ credit: gasolin
 
 ## 0.1 2016/1/1
 
+Validate what if we use it as a browser new tab
+
 ### Feature
 * support open url with iframe in dialog (**widget**)
 
@@ -58,3 +65,7 @@ credit: gasolin
 * update library versions
 
 credit: gasolin, shinglyu
+
+## Prototype
+
+Validate search bar could be more useful with [tag suggestion](https://github.com/gasolin/webby#order-tag-suggestion-interface)
