@@ -1,16 +1,26 @@
 ## 0.4 In development
 
-validate it will be useful when it did works as browser's [new tab addon](https://addons.mozilla.org/en-US/firefox/addon/tabwebby/)
+validate the prototype will be useful when it did works as browser's [new tab addon](https://addons.mozilla.org/en-US/firefox/addon/tabwebby/)
 
 ### Feature
 
 * support template string
-* cache dialogs
+* cache last 8 messages when reopen the page
+* type address could open url directly
+
+### Fix
+* always scroll to the latest dialog
+* Not clean input when open app
+* can search term with multiple spaces
 
 ### Change
 * rename project to webby
 * open app in same page
-* Not clean input when open app
+* use custom template string for search terms and bot conversations
+* move bot response in a module so we can change personality in the future
+* add version to each verb so we can update them when version pumped in the future
+* store timestamp in chat object so we can show times in each dialog in the future
+* refactor _renderChatBox to DialogManager 
 
 ## 0.3 2016/1/10
 
