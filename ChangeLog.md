@@ -1,9 +1,14 @@
-## 0.4 In development
+## 0.5 In development
 
-validate the prototype will be useful when it did works as browser's [new tab addon](https://addons.mozilla.org/en-US/firefox/addon/tabwebby/)
+validate its possible to wrap web service api as command
+
+## 0.4 2016/1/16
+
+validate the prototype will be useful when it did works as Firefox browser [new tab addon](https://addons.mozilla.org/en-US/firefox/addon/tabwebby/)
 
 ### Feature
 
+* Available as Firefox browser [new tab addon](https://addons.mozilla.org/en-US/firefox/addon/tabwebby/)
 * support template string
 * cache last 8 messages when reopen the page
 * type address could open url directly
@@ -26,6 +31,8 @@ validate the prototype will be useful when it did works as browser's [new tab ad
 * refactor _renderChatBox to DialogManager 
 * refactor wrap verb handlers to verbXxxHandler.runCommand/.createSuggestion methods
 
+credit: gasolin, shinglyu
+
 ## 0.3 2016/1/10
 
 validate verbs could be store locally in indexedDB and extensible
@@ -40,6 +47,7 @@ validate verbs could be store locally in indexedDB and extensible
 
 * clear input field after click suggestion field
 * fix auto gh-pages deployment
+* fix 2-column layout
 
 ### Change
 
