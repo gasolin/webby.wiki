@@ -12,6 +12,9 @@ validate the prototype will be useful when it did works as browser's [new tab ad
 * always scroll to the latest dialog
 * Not clean input when open app
 * can search term with multiple spaces
+* type full 'open' or 'config' to show correct suggest tag
+* suggestion field should list all providers when type verb name on searchbar
+* show tip when typing only matched keyword but with on search term
 
 ### Change
 * rename project to webby
@@ -21,6 +24,7 @@ validate the prototype will be useful when it did works as browser's [new tab ad
 * add version to each verb so we can update them when version pumped in the future
 * store timestamp in chat object so we can show times in each dialog in the future
 * refactor _renderChatBox to DialogManager 
+* refactor wrap verb handlers to verbXxxHandler.runCommand/.createSuggestion methods
 
 ## 0.3 2016/1/10
 
