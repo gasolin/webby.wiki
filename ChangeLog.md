@@ -3,6 +3,7 @@
 validate its possible to wrap web service api as command
 
 ## 0.4 2016/1/16
+**NEED RESET DEFAULT VERB ADDONS**
 
 validate the prototype will be useful when it did works as Firefox browser [new tab addon](https://addons.mozilla.org/en-US/firefox/addon/tabwebby/)
 
