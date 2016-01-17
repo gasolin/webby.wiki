@@ -2,7 +2,7 @@
 
 validate its possible to wrap web service api as command
 
-## 0.4 2016/1/16
+## 0.4 2016/1/17
 **NEED RESET TO DEFAULT VERBS**
 Note the protoype is not stable yet, the syntax will changing and cause cached data obsolete. When you met issue, please run `config > config addons` and tap `RESET TO DEFAULT VERBS`
 
