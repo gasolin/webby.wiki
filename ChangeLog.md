@@ -3,7 +3,8 @@
 validate its possible to wrap web service api as command
 
 ## 0.4 2016/1/16
-**NEED RESET DEFAULT VERB ADDONS**
+**NEED RESET TO DEFAULT VERBS**
+Note the protoype is not stable yet, the syntax will changing and cause cached data obsolete. When you met issue, please run `config > config addons` and tap `RESET TO DEFAULT VERBS`
 
 validate the prototype will be useful when it did works as Firefox browser [new tab addon](https://addons.mozilla.org/en-US/firefox/addon/tabwebby/)
 
