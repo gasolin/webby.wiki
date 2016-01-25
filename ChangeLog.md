@@ -1,6 +1,6 @@
 ## 0.6 In development
 
-validate with commands concept, web service api can be run as alias or batch executed
+validate web service api can be run as alias or batch executed with commands concept
 
 
 ## 0.5 2016/1/25
