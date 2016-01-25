@@ -1,6 +1,22 @@
-## 0.5 In development
+## 0.6 In development
+
+validate with commands concept, web service api can be run as alias or batch executed
+
+
+## 0.5 2016/1/25
 
 validate its possible to wrap web service api as command
+
+**CACHED VERBS MAY CLEANED WHEN DEFAULT VERBS GET UPDATE**
+Note the prototype is not stable yet, your cached entry will be cleaned when default verbs is updated
+
+### Feature
+
+* add IFTTT as new verbOpen type option 
+* able to add/remove search provider locally
+* user will got updated version without manually reset verbs when verbs updated
+
+credit: gasolin
 
 ## 0.4 2016/1/17
 **NEED RESET TO DEFAULT VERBS**
